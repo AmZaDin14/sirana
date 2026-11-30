@@ -2,6 +2,12 @@
 
 A full-stack web portal and CMS built with **Laravel 11**, **Filament 3**, and **Laravel Folio**. Designed for organizations to publish news and activities, showcase team/member structure, and moderate nested reader comments from a unified admin dashboard.
 
+## Screenshots
+
+| Public Portal | Filament 3 Admin Dashboard |
+|---|---|
+| ![Public Portal](docs/screenshots/home.png) | ![Admin Dashboard](docs/screenshots/dashboard.png) |
+
 ## Features
 
 - **Filament 3 Admin Dashboard** — CRUD management for News, Activities, Members, and Comments (`app/Filament/Resources/`)
@@ -36,7 +42,7 @@ php artisan make:filament-user
 composer run dev
 ```
 
-Access the public site at `http://localhost:8000` and the Filament admin panel at `http://localhost:8000/admin` (or the configured panel path).
+Access the public site at `http://localhost:8000` and the Filament admin panel at `http://localhost:8000/dashboard`.
 
 ## Project Structure
 
